@@ -1,15 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0ea5e9,100:22d3ee&height=190&section=header&text=elias12vr&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desarrollador%20%C2%B7%20Linux%20%C2%B7%20GNOME&descAlignY=60&descSize=18" width="100%" alt="elias12vr" />
+<img src="assets/icon.png" width="190" alt="Icono de elias12vr" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Desarrollador+%C2%B7+Linux+%C2%B7+GNOME;Python+%C2%B7+JavaScript+%C2%B7+Kotlin+%C2%B7+C%23;Construyendo+Gitpaper)](https://git.io/typing-svg)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0ea5e9,100:22d3ee&height=190&section=header&text=elias12vr&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desarrollador%20%C2%B7%20Linux%20%C2%B7%20Open%20Source&descAlignY=60&descSize=18" width="100%" alt="elias12vr" />
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Desarrollador+%C2%B7+Linux+%C2%B7+Open+Source;Python+%C2%B7+JavaScript+%C2%B7+Kotlin+%C2%B7+C%23;Construyendo+Gitpaper)](https://git.io/typing-svg)
 
 </div>
 
 ## 👋 Sobre mí
 
-- 🐧 Desarrollo herramientas para **Linux** y **GNOME**.
-- 🚀 Actualmente trabajo en **[Gitpaper](https://github.com/elias12vr/gitpaper)**, un selector de fondos para GNOME.
+- 🐧 Desarrollo herramientas de escritorio y web sobre **Linux**.
+- 🚀 Actualmente trabajo en **[Gitpaper](https://github.com/elias12vr/gitpaper)**, un selector de fondos de pantalla.
 - 🌐 También tengo proyectos web con **JavaScript/EJS** y de escritorio con **Kotlin/C#**.
 - 🧩 Me interesan el open source, la automatización y el código limpio.
 
@@ -43,7 +45,6 @@
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
   <img src="https://img.shields.io/badge/GTK-4A86CF?style=for-the-badge&logo=gtk&logoColor=white" alt="GTK" />
-  <img src="https://img.shields.io/badge/GNOME-4A86CF?style=for-the-badge&logo=gnome&logoColor=white" alt="GNOME" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
