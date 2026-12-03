@@ -2,8 +2,8 @@ name: Actualizar proyectos
 
 on:
   schedule:
-    # Cada hora; GitHub puede retrasarlo unos minutos.
-    - cron: "17 * * * *"
+    # Cada 15 minutos; GitHub puede retrasarlo unos minutos.
+    - cron: "*/15 * * * *"
   push:
     branches: [main]
   workflow_dispatch:

@@ -49,7 +49,7 @@ def clean_description(text: str | None, limit: int = 110) -> str:
     text = " ".join((text or "").split())
     text = text.replace("|", "\\|")
     if not text:
-        return "Sin descripción."
+        return "—"
     if len(text) > limit:
         text = text[: limit - 1].rstrip() + "…"
     return text
