@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/icon.png" width="190" alt="Icono de elias12vr" />
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0ea5e9,100:22d3ee&height=190&section=header&text=elias12vr&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desarrollador%20%C2%B7%20Linux%20%C2%B7%20Open%20Source&descAlignY=60&descSize=18" width="100%" alt="elias12vr" />
+
+<img src="assets/icon.png" width="190" alt="Icono de elias12vr" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Desarrollador+%C2%B7+Linux+%C2%B7+Open+Source;Python+%C2%B7+JavaScript+%C2%B7+Kotlin+%C2%B7+C%23;Construyendo+Gitpaper)](https://git.io/typing-svg)
 
